@@ -76,10 +76,10 @@ export function CalculatorBody() {
       >
         <p
           style={{
-            top: "100px",
+            top: "116px",
             right: "0px",
             position: "relative",
-            fontSize: "40px",
+            fontSize: "32px",
             color: textcolour,
             // backgroundColor: "yellow",
             textAlign: "right",
